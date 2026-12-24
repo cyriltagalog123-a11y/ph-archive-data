@@ -2832,6 +2832,37 @@
       ],
       "title": "Justice Leonen to swear in Tito Sotto as Vice President on Dec. 24"
     },
+    "https://cebudailynews.inquirer.net/796839/keep-christmas-celebration-noise-at-reasonable-levels-public-urged": {
+      "dateISO": "2026-12-24T08:47:48Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "b434603e61beccadf10b3e21",
+      "officials": [],
+      "originalUrl": "https://cebudailynews.inquirer.net/796839/keep-christmas-celebration-noise-at-reasonable-levels-public-urged",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "CEBU CITY, Philippines — As Christmas Eve celebrations bring families and communities together on December 24, authorities are reminding residents to keep videoke sessions, loudspeakers and other sound systems at reasonable noise levels to avoid disturbing their neighbors. With households expected to hold gatherings an",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Keep Christmas celebration noise at reasonable levels, public urged"
+    },
+    "https://cebudailynews.inquirer.net/796982/gun-owners-in-central-visayas-urged-to-secure-firearms-amid-holidays": {
+      "dateISO": "2026-12-24T10:00:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "fd343e9792136981107615e7",
+      "officials": [],
+      "originalUrl": "https://cebudailynews.inquirer.net/796982/gun-owners-in-central-visayas-urged-to-secure-firearms-amid-holidays",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "CEBU CITY, Philippines — Licensed gun owners in Central Visayas are being urged to secure and properly store their firearms during the holidays to prevent unauthorized access, accidental discharge, and other incidents that could endanger lives. The Police Regional Office in Central Visayas (PRO-7) issued the reminder t",
+      "tags": [
+        "Investigations and claims",
+        "National and local governance"
+      ],
+      "title": "Gun owners in Central Visayas urged to secure firearms amid holidays"
+    },
     "https://entertainment.inquirer.net/687224/randy-see-model-and-first-mr-chinatown-winner-dies-in-car-accident": {
       "dateISO": "2026-10-19T09:10:40Z",
       "editorialStatus": "pending",
@@ -4943,6 +4974,23 @@
         "Elections and appointments"
       ],
       "title": "Paghirang ni PBBM kay Tito Sotto bilang bagong VP, kinumpirma ng Kongreso"
+    },
+    "https://gmanetwork.com/news/balitambayan/balita/1013632/tito-sotto-nanumpa-bilang-ika-16-bise-presidente-ng-pilipinas/story": {
+      "dateISO": "2026-12-24T09:09:02Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "bfdbdb21a090df15a5aa14e7",
+      "officials": [
+        "Sara Duterte"
+      ],
+      "originalUrl": "https://gmanetwork.com/news/balitambayan/balita/1013632/tito-sotto-nanumpa-bilang-ika-16-bise-presidente-ng-pilipinas/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Nanumpa si Vicente \"Tito\" Sotto III nitong Huwebes bilang ika-16 na bise presidente ng Pilipinas, kapalit ni Sara Duterte matapos itong mahatulang may sala ng impeachment court ng Senado dahil sa hindi maipaliwanag na kayamanan.",
+      "tags": [
+        "Investigations and claims"
+      ],
+      "title": "Tito Sotto, nanumpa bilang ika-16 Bise Presidente ng Pilipinas"
     },
     "https://gmanetwork.com/news/balitambayan/pinoyabroad/1008301/ph-embassy-nagpaalala-sa-mga-pinoy-sa-france-na-mag-ingat-at-maghanda-sa-gitna-ng-malawakang-kil/story": {
       "dateISO": "2026-11-04T11:48:59Z",
@@ -12478,6 +12526,72 @@
       ],
       "title": "SC: Motions vs. ruling on votes needed to convict Sara Duterte remain pending"
     },
+    "https://gmanetwork.com/news/topstories/nation/1013623/win-gatchalian-no-operational-impact-if-ph-starts-2027-under-reenacted-budget/story": {
+      "dateISO": "2026-12-24T07:28:46Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "3dc2c0b0d907e2e9661af6eb",
+      "officials": [
+        "Ferdinand R. Marcos Jr."
+      ],
+      "originalUrl": "https://gmanetwork.com/news/topstories/nation/1013623/win-gatchalian-no-operational-impact-if-ph-starts-2027-under-reenacted-budget/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Senate President Sherwin Gatchalian on Thursday said government operations would not be affected even if the country begins 2027 under a reenacted budget while President Ferdinand “Bongbong” Marcos Jr. reviews the ratified national budget bill.",
+      "tags": [
+        "Elections and appointments",
+        "Budget and economy",
+        "National and local governance"
+      ],
+      "title": "Win Gatchalian: No operational impact if PH starts 2027 under reenacted budget"
+    },
+    "https://gmanetwork.com/news/topstories/nation/1013626/tito-sotto-vows-to-do-best-in-repairing-marcos-sara-duterte-ties/story": {
+      "dateISO": "2026-12-24T07:41:48Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "cd28d78f32c262685f409986",
+      "officials": [
+        "Ferdinand R. Marcos Jr.",
+        "Sara Duterte"
+      ],
+      "originalUrl": "https://gmanetwork.com/news/topstories/nation/1013626/tito-sotto-vows-to-do-best-in-repairing-marcos-sara-duterte-ties/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Vice President Vicente “Tito” Sotto III said on Thursday that he will do his best to mend the strained relationship between President Ferdinand Marcos Jr. and his predecessor, former Vice President Sara Duterte.",
+      "tags": [],
+      "title": "Tito Sotto vows to do best in repairing Marcos-Sara Duterte ties"
+    },
+    "https://gmanetwork.com/news/topstories/nation/1013635/tito-sotto-interested-in-how-leni-robredo-ran-ovp/story": {
+      "dateISO": "2026-12-24T09:44:54Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "1b34deb46ae68f3b73564ba2",
+      "officials": [],
+      "originalUrl": "https://gmanetwork.com/news/topstories/nation/1013635/tito-sotto-interested-in-how-leni-robredo-ran-ovp/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Vice President Vicente “Tito” Sotto III said he\"s interested in how Naga City Mayor Leni Robredo ran the office when she was vice president and servied for the public even without a government position.",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Tito Sotto interested in how Leni Robredo ran OVP"
+    },
+    "https://gmanetwork.com/news/topstories/nation/1013641/doh-urges-parents-to-keep-children-away-from-firecrackers-after-14-injuries-logged/story": {
+      "dateISO": "2026-12-24T11:14:22Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "8e4c17c4c820044ef7b22d72",
+      "officials": [],
+      "originalUrl": "https://gmanetwork.com/news/topstories/nation/1013641/doh-urges-parents-to-keep-children-away-from-firecrackers-after-14-injuries-logged/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "The Department of Health (DOH) reminded parents and guardians to keep children away from firecrackers to prevent accidents after recording 14 fireworks-related injuries as of December 24, Christmas Eve.",
+      "tags": [
+        "Education and health",
+        "National and local governance"
+      ],
+      "title": "DOH urges parents to keep children away from firecrackers after 14 injuries logged"
+    },
     "https://gmanetwork.com/news/topstories/regions/1005759/bcda-submits-pax-silica-legal-framework-to-marcos/story": {
       "dateISO": "2026-10-13T06:50:28Z",
       "editorialStatus": "pending",
@@ -12840,6 +12954,21 @@
         "National and local governance"
       ],
       "title": "Steel span slides into river during bridge retrofit in Cotabato City; 5 hurt"
+    },
+    "https://gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story": {
+      "dateISO": "2026-12-24T11:02:35Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "bd9152d9361bd58c15b63cab",
+      "officials": [],
+      "originalUrl": "https://gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story",
+      "sourceName": "GMA News",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "More sea turtles, or pawikan, have been found dead in Romblon, bringing the death toll to 263 as of December 24, according to the latest data from the provincial government.",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Pawikan death toll in Romblon rises to 263"
     },
     "https://gmanetwork.com/news/topstories/ulatfilipino/1011650/sara-duterte-humarap-sa-witness-stand-sa-sarili-niyang-impeachment-trial/story": {
       "dateISO": "2026-12-04T04:04:01Z",
@@ -18587,6 +18716,66 @@
       ],
       "title": "Sandro Marcos on Sara Duterte’s ouster as VP: 'Not worth rubbing it in'"
     },
+    "https://newsinfo.inquirer.net/2363060/baguio-targets-76-6-waste-diversion-rate-by-2034": {
+      "dateISO": "2026-12-24T08:52:34Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "05b5e227d36a6b9298e9f744",
+      "officials": [],
+      "originalUrl": "https://newsinfo.inquirer.net/2363060/baguio-targets-76-6-waste-diversion-rate-by-2034",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "BAGUIO CITY — The city government aims to raise its daily waste diversion rate to 76.6 percent by 2034, up from 51.3 percent in 2024, as it steps up efforts to reduce waste disposal and recover more recyclable materials. Based on the city’s 2024 Waste Analysis and Characterization Study (WACS) and Ten-Year Solid Waste",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Baguio targets 76.6% waste diversion rate by 2034"
+    },
+    "https://newsinfo.inquirer.net/2363063/commercial-fishing-invasion-affecting-local-catch-in-bataan-waters": {
+      "dateISO": "2026-12-24T09:02:16Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "0b46ca7edbfd394ae27e9248",
+      "officials": [],
+      "originalUrl": "https://newsinfo.inquirer.net/2363063/commercial-fishing-invasion-affecting-local-catch-in-bataan-waters",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "BALANGA CITY, Bataan – About 3,000 fisherfolk operating in the Bataan towns of Orion, Limay, and Mariveles and Balanga City, are seeking the intervention of the national government in regulating rampant commercial fishing that has affected their livelihood. Fishermen have been adversely affected by the presence of comm",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Commercial fishing invasion affecting local catch in Bataan waters"
+    },
+    "https://newsinfo.inquirer.net/2363080/afp-escaped-robbery-suspect-no-longer-inside-camp-aguinaldo": {
+      "dateISO": "2026-12-24T09:25:24Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "3e3ea2d74decff47d202c4e9",
+      "officials": [],
+      "originalUrl": "https://newsinfo.inquirer.net/2363080/afp-escaped-robbery-suspect-no-longer-inside-camp-aguinaldo",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "MANILA, Philippines — A robbery suspect who escaped from police custody on Dec. 21 is no longer inside Camp Aguinaldo in Quezon City, the Armed Forces of the Philippines (AFP) said on Thursday. In a statement, the AFP General Headquarters and Headquarters Service Command said camp security personnel immediately impleme",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "AFP: Escaped robbery suspect no longer inside Camp Aguinaldo"
+    },
+    "https://newsinfo.inquirer.net/2363091/fair-weather-expected-across-ph-on-christmas-day": {
+      "dateISO": "2026-12-24T10:00:29Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "860d2f32695ba57041734695",
+      "officials": [],
+      "originalUrl": "https://newsinfo.inquirer.net/2363091/fair-weather-expected-across-ph-on-christmas-day",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "MANILA, Philippines — Generally fair weather is expected to prevail across the country on Christmas Day, the state weather bureau said on Thursday. In its 5 p.m. weather forecast, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (Pagasa) said the easterlies, or warm winds coming from the",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Fair weather expected across PH on Christmas Day"
+    },
     "https://newsinfo.inquirer.net/?p=2344847": {
       "dateISO": "2026-11-21T11:19:12Z",
       "editorialStatus": "pending",
@@ -18876,6 +19065,21 @@
         "National and local governance"
       ],
       "title": "Kim de Leon hurdles appointments panel, confirmed as budget secretary"
+    },
+    "https://philstar.com/business/2026/12/24/2578916/marcos-suspends-lpg-kerosene-excise-taxes-3rd-time-2026": {
+      "dateISO": "2026-12-24T07:26:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "33070de8a3b000209323d68c",
+      "officials": [],
+      "originalUrl": "https://philstar.com/business/2026/12/24/2578916/marcos-suspends-lpg-kerosene-excise-taxes-3rd-time-2026",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Executive Order 132, which took effect on Wednesday, December 23, is the third suspension this year for liquefied petroleum gas (LPG) and kerosene. Gasoline and diesel are still taxed. &nbsp;",
+      "tags": [
+        "Budget and economy"
+      ],
+      "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time in 2026"
     },
     "https://philstar.com/climate-and-environment/2026/11/22/2571868/un-chief-warns-landslides-drought-threaten-banaue-rice-terraces": {
       "dateISO": "2026-11-22T04:21:00Z",
@@ -26473,6 +26677,84 @@
       ],
       "title": "Congress confirms Tito Sotto as Philippines' 16th vice president"
     },
+    "https://philstar.com/headlines/2026/12/24/2578799/sandro-wont-block-impeach-efforts-vs-marcos-jr": {
+      "dateISO": "2026-12-23T16:00:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "b334de3a788277f54c65ae3f",
+      "officials": [
+        "Ferdinand R. Marcos Jr."
+      ],
+      "originalUrl": "https://philstar.com/headlines/2026/12/24/2578799/sandro-wont-block-impeach-efforts-vs-marcos-jr",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "House Majority Leader Sandro Marcos said he will not block any impeachment complaint filed against his father, President Marcos.",
+      "tags": [
+        "Investigations and claims"
+      ],
+      "title": "Sandro won’t block impeach efforts vs Marcos Jr."
+    },
+    "https://philstar.com/headlines/2026/12/24/2578900/philippines-restates-sabah-claim-it-vows-help-7-filipinos-jailed-there": {
+      "dateISO": "2026-12-24T02:50:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "31fc0ee0a1dc31e743d4dfe6",
+      "officials": [],
+      "originalUrl": "https://philstar.com/headlines/2026/12/24/2578900/philippines-restates-sabah-claim-it-vows-help-7-filipinos-jailed-there",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "The Philippines said on Wednesday, December 23, that it has never given up its claim to parts of Sabah as it promised to provide assistance to seven Filipinos whom a court in the Malaysian state sentenced to 15 years in prison.",
+      "tags": [
+        "Investigations and claims"
+      ],
+      "title": "Philippines restates Sabah claim as it vows help for 7 Filipinos jailed there"
+    },
+    "https://philstar.com/headlines/2026/12/24/2578907/lacson-senate-voted-bicam-report-p72-trillion-budget-without-seeing-line-items": {
+      "dateISO": "2026-12-24T05:48:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "1f437127735346a5aa78a8b9",
+      "officials": [],
+      "originalUrl": "https://philstar.com/headlines/2026/12/24/2578907/lacson-senate-voted-bicam-report-p72-trillion-budget-without-seeing-line-items",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Lacson also said he received information that the head of the House appropriations committee tried at the last minute to add changes to the final 2027 budget report that bicam representatives from both chambers had not agreed upon during the deliberations.",
+      "tags": [
+        "Elections and appointments",
+        "Budget and economy"
+      ],
+      "title": "Lacson: Senate voted on bicam report on P7.2-trillion budget without seeing line items"
+    },
+    "https://philstar.com/headlines/2026/12/24/2578914/fact-check-old-baste-duterte-oath-taking-video-recirculates-breaking-news": {
+      "dateISO": "2026-12-24T06:54:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "0f7100fafbc31349c3c86c97",
+      "officials": [],
+      "originalUrl": "https://philstar.com/headlines/2026/12/24/2578914/fact-check-old-baste-duterte-oath-taking-video-recirculates-breaking-news",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Davao City Mayor Sebastian &ldquo;Baste&rdquo; Duterte took his oath as president of Partido Demokratikong Pilipino-Laban ng Bayan (PDP-Laban) in April, not December, contrary to claims in a Facebook post labeled &ldquo;breaking news.&rdquo;",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "Fact check: Old Baste Duterte oath-taking video recirculates as 'breaking news'"
+    },
+    "https://philstar.com/headlines/2026/12/24/2578919/marcos-calls-filipinos-stay-generous-christmas-message": {
+      "dateISO": "2026-12-24T09:47:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "9717c26d0a6c22f0a0b4d9f7",
+      "officials": [
+        "Ferdinand R. Marcos Jr."
+      ],
+      "originalUrl": "https://philstar.com/headlines/2026/12/24/2578919/marcos-calls-filipinos-stay-generous-christmas-message",
+      "sourceName": "The Philippine Star",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "President Ferdinand Marcos Jr., on Christmas eve, urged Filipinos to keep the spirit of generosity alive through hard times.",
+      "tags": [],
+      "title": "Marcos calls on Filipinos to stay generous in Christmas message"
+    },
     "https://philstar.com/health-and-family/2026/11/25/2572073/mothers-urge-doh-replenish-depleted-pneumococcal-conjugate-vaccine-stocks": {
       "dateISO": "2026-11-25T08:02:00Z",
       "editorialStatus": "pending",
@@ -27156,6 +27438,23 @@
         "Elections and appointments"
       ],
       "title": "FACT CHECK: Sara Duterte can’t run for president in 2028"
+    },
+    "https://rappler.com/newsbreak/fact-check/sara-duterte-conviction-not-declared-invalid": {
+      "dateISO": "2026-12-24T03:00:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "ca912cf7d260d7c327fe319d",
+      "officials": [
+        "Sara Duterte"
+      ],
+      "originalUrl": "https://rappler.com/newsbreak/fact-check/sara-duterte-conviction-not-declared-invalid",
+      "sourceName": "Rappler",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "There is no ruling from any court invalidating the conviction verdict against ousted vice president Sara Duterte, contrary to the claim",
+      "tags": [
+        "Investigations and claims"
+      ],
+      "title": "FACT CHECK: Sara Duterte’s conviction has not been declared invalid"
     },
     "https://rappler.com/newsbreak/fact-check/sara-duterte-counsel-did-not-call-people-power-asean-summit": {
       "dateISO": "2026-11-17T06:01:28Z",
@@ -30422,6 +30721,21 @@
       ],
       "title": "Why Sol Iglesias’ testimony matters in Duterte’s ICC trial"
     },
+    "https://rappler.com/philippines/sotto-takes-oath-as-vice-president": {
+      "dateISO": "2026-12-24T03:19:31Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "06e979052054236b2335028b",
+      "officials": [],
+      "originalUrl": "https://rappler.com/philippines/sotto-takes-oath-as-vice-president",
+      "sourceName": "Rappler",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Sotto is sworn in by Senior Associate Justice Marvic Leonen, who dissented in the SC ruling rejecting bids to block the impeachment court's September 23 decision",
+      "tags": [
+        "Investigations and claims"
+      ],
+      "title": "Sotto takes oath as vice president"
+    },
     "https://rappler.com/philippines/sotto-wants-institutionalized-rules-absentee-senators": {
       "dateISO": "2026-11-04T09:52:06Z",
       "editorialStatus": "pending",
@@ -30720,6 +31034,21 @@
         "Elections and appointments"
       ],
       "title": "It’s official: Tito Sotto takes over as vice president from Sara Duterte"
+    },
+    "https://rappler.com/philippines/tito-sotto-oath-vice-president-seeks-unity-marcos-duterte": {
+      "dateISO": "2026-12-24T06:12:12Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "b83ca1dc2730dd44431f1158",
+      "officials": [
+        "Sara Duterte"
+      ],
+      "originalUrl": "https://rappler.com/philippines/tito-sotto-oath-vice-president-seeks-unity-marcos-duterte",
+      "sourceName": "Rappler",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Vice President Tito Sotto says he has also arranged a meeting with Leni Robredo to discuss how she carried out the role of vice president without holding a Cabinet position",
+      "tags": [],
+      "title": "‘Unifier’ Sotto reaches out to Sara Duterte in bid to mend rift with Marcos"
     },
     "https://rappler.com/philippines/top-moments-duterte-icc-trial-december-7-10-2026": {
       "dateISO": "2026-12-14T13:29:57Z",
@@ -31335,6 +31664,22 @@
       ],
       "title": "Tito Sotto is Marcos’ VP pick | The wRap"
     },
+    "https://rappler.com/video/daily-wrap/december-23-2026": {
+      "dateISO": "2026-12-23T14:28:00Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "7270bbc98fdbb472f5c095c3",
+      "officials": [],
+      "originalUrl": "https://rappler.com/video/daily-wrap/december-23-2026",
+      "sourceName": "Rappler",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "Today’s headlines: Tito Sotto, national budget, Clint Eastwood",
+      "tags": [
+        "Elections and appointments",
+        "Budget and economy"
+      ],
+      "title": "Congress confirms Tito Sotto as new VP | The wRap"
+    },
     "https://rappler.com/video/daily-wrap/december-8-2026": {
       "dateISO": "2026-12-08T14:00:00Z",
       "editorialStatus": "pending",
@@ -31921,6 +32266,21 @@
         "National and local governance"
       ],
       "title": "DepEd rolls out MacBook Neo to Antipolo teachers, boosts training"
+    },
+    "https://technology.inquirer.net/151229/ninetysix-studios-brings-filipino-childhood-to-video-games": {
+      "dateISO": "2026-12-24T11:07:39Z",
+      "editorialStatus": "pending",
+      "firstCapturedAt": "2026-12-24",
+      "id": "5b44543377602a5fc640903a",
+      "officials": [],
+      "originalUrl": "https://technology.inquirer.net/151229/ninetysix-studios-brings-filipino-childhood-to-video-games",
+      "sourceName": "INQUIRER.net",
+      "sourceType": "publisher-rss-metadata",
+      "summary": "MANILA, Philippines – NinetySix Studios, an indie game development team based in General Santos City, Philippines, is bringing familiar childhood experiences into the world of video games with titles inspired by nostalgia, friendship, and fun. Stuck in the office and daydreaming about video games? What about being outs",
+      "tags": [
+        "National and local governance"
+      ],
+      "title": "NinetySix Studios brings Filipino childhood to video games"
     }
   },
   "schemaVersion": 2
